@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    linear-gradient(180deg, rgba(247, 245, 239, 0.92), rgba(240, 245, 243, 0.9)),
+    #f7f5ef;
+  color: #1f2933;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(62, 124, 133, 0.35);
+  outline-offset: 2px;
+}
+
+@layer components {
+  .panel {
+    @apply border border-black/10 bg-white/85 shadow-soft;
+    border-radius: 8px;
+  }
+
+  .field {
+    @apply w-full border border-black/10 bg-white px-3 py-2 text-sm text-ink placeholder:text-ink/40;
+    border-radius: 6px;
+  }
+
+  .label {
+    @apply text-xs font-semibold uppercase tracking-wide text-ink/60;
+  }
+
+  .icon-button {
+    @apply inline-flex h-10 w-10 shrink-0 items-center justify-center border border-black/10 bg-white text-ink transition hover:border-ink/30 hover:bg-paper;
+    border-radius: 6px;
+  }
+
+  .primary-button {
+    @apply inline-flex min-h-10 items-center justify-center gap-2 bg-ink px-4 py-2 text-sm font-semibold text-white transition hover:bg-ink/90;
+    border-radius: 6px;
+  }
+
+  .subtle-button {
+    @apply inline-flex min-h-10 items-center justify-center gap-2 border border-black/10 bg-white px-3 py-2 text-sm font-semibold text-ink transition hover:border-ink/30 hover:bg-paper;
+    border-radius: 6px;
+  }
+}
